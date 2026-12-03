@@ -1,0 +1,12 @@
+{
+  "landing": {
+    "title": "Focus. Plans. Real progress.",
+    "description": "FocusFlow helps you schedule tasks, protect your attention, and turn learning into a lasting habit.",
+    "login": "Sign in with Google",
+    "language": "Language",
+    "theme": "Theme",
+    "toggleTheme": "Toggle theme",
+    "lightTheme": "Light",
+    "darkTheme": "Dark"
+  }
+}
